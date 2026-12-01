@@ -85,3 +85,57 @@ Generated Documentation
 - Improved generation accuracy and performance
 - Support for additional AI models
 
+## 🚀 Installation and Setup
+
+### Prerequisites
+
+- Python
+- Flutter SDK
+- Dart
+- Git
+
+### Backend Setup
+
+Navigate to the backend folder:
+
+```bash
+cd backend
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the Flask server:
+
+```bash
+python -m flask --app main run --port 5000
+```
+
+The AI model will be downloaded automatically on the first run if it is not already cached.
+
+### Frontend Setup
+
+Open a new terminal in the project's root directory.
+
+Install Flutter dependencies:
+
+```bash
+flutter pub get
+```
+
+Run the application:
+
+```bash
+flutter run -d chrome
+```
+
+### Usage
+
+1. Enter a source code snippet.
+2. Select the documentation type.
+3. Click Generate Docs.
+4. View the AI-generated documentation.
+
